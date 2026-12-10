@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "node",
+  "upstream": {
+    "repository": "eps1lon/actions-label-merge-conflict",
+    "synced_tag": "v3.1.0",
+    "synced_commit": "0273be72a0bbd58fcd71d0d6c02c209b50d1e5e1",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "npm@11.19.1",
+    "node_version": "24",
+    "script": "build"
+  }
+}
